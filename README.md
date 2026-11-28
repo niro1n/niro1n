@@ -103,8 +103,8 @@ Public codebases, architectural experiments, and ongoing contributions.
     <img src="https://img.shields.io/badge/INSTAGRAM-%40rinorezky-090909?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
   &nbsp;
-  <a href="mailto:syahfrino.rezky@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-syahfrino.rezky%40gmail.com-090909?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="mailto:syahfrinorezky@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-syahfrinorezky%40gmail.com-090909?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
 
